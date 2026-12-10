@@ -1,7 +1,7 @@
 url: $SECRET_SITE/health/sistema
 status: up
 code: 200
-responseTime: 213
-lastUpdated: 2026-12-09T07:32:21.766Z
+responseTime: 201
+lastUpdated: 2026-12-10T11:09:02.574Z
 startTime: 2026-09-16T14:23:24.196Z
 generator: Upptime <https://github.com/upptime/upptime>
