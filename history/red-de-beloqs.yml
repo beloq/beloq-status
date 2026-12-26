@@ -1,7 +1,7 @@
 url: $SECRET_SITE/health/red
 status: up
 code: 200
-responseTime: 290
-lastUpdated: 2026-12-25T02:55:49.151Z
+responseTime: 312
+lastUpdated: 2026-12-26T02:49:05.885Z
 startTime: 2026-09-16T14:23:40.404Z
 generator: Upptime <https://github.com/upptime/upptime>
